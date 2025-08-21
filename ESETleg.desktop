@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ESETleg
+Comment=ESET Endpoint Antivirus for Linux AppIndicator
+GenericName=App Indicator
+Exec=python3 -m esetleg
+Icon=eset-eea.svg
+Type=Application
+StartupNotify=false
+Categories=System;Security

@@ -1,0 +1,28 @@
+[project]
+name = "esetleg"
+version = "0.1.0"
+description = "ESET Endpoint Antivirus for Linux AppIndicator"
+readme = "README.md"
+authors = [
+    { name = "László Várady", email = "laszlo.varady@axoflow.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pygobject>=3.52.3",
+    "pystemd>=0.13.4",
+]
+
+[project.scripts]
+esetleg = "esetleg:main"
+
+[build-system]
+requires = ["uv_build>=0.8.12,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12.10",
+]
